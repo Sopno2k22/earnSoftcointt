@@ -1,0 +1,2 @@
+# earnSoftcointt
+earn more 
